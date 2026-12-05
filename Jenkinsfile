@@ -5,7 +5,7 @@ pipeline {
         // Jenkins credential binding for Docker Hub login
         DOCKERHUB_CREDENTIALS = credentials('dockerhub-creds')
         // Your Docker Hub image path
-        IMAGE_NAME = "Ekemini33312/attendance-tracker"
+        IMAGE_NAME = "ekemini33312/attendance-tracker"
     }
 
     stages {
