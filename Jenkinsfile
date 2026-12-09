@@ -7,6 +7,10 @@ pipeline {
 
         // Docker Hub repository
         IMAGE_NAME = 'ekemini33312/attendance-tracker'
+    
+    }
+     triggers {
+        githubPush()
     }
 
     stages {
