@@ -1,0 +1,28 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: attendance-tracker
+  labels:
+    app: attendance-tracker
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: attendance-tracker
+  template:
+    metadata:
+      labels:
+        app: attendance-tracker
+    spec:
+      containers:
+        - name: attendance-tracker
+          image: ekemini33312/attendance-tracker:latest
+          ports:
+            - containerPort: 5000
+          resources:
+            requests:
+              memory: "128Mi"
+              cpu: "100m"
+            limits:
+              memory: "256Mi"
+              cpu: "200m"
