@@ -33,7 +33,7 @@ jobs:
           image-ref: '${{ env.IMAGE_NAME }}:${{ github.run_number }}'
           format: 'table'
           exit-code: '1'
-          severity: 'CRITICAL'
+          severity: 'CRITICAL,HIGH'
 
       # Stage 3: Log in to Docker Hub (Only runs if Trivy passes)
       - name: Log in to Docker Hub
