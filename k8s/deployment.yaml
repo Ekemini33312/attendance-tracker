@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: attendance-tracker
-          image: ekemini33312/attendance-tracker:4a0da1e5ae9b27eeb49845a3c871a9d00115a7db
+          image: ekemini33312/attendance-tracker:2
           ports:
             - containerPort: 5000
           resources:
